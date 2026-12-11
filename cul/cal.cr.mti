@@ -1,0 +1,19 @@
+//vdi-fileshare02/UEMprofiles/029256381/Desktop/cul/reg.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none //vdi-fileshare02/UEMprofiles/029256381/Desktop/cul/reg.vhd
+QuestaSim-64 vcom 10.7 Compiler 2017.12 Dec  7 2017
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity reg
+-- Compiling architecture Behavioral of reg
+
+} {} {}} //vdi-fileshare02/UEMprofiles/029256381/Desktop/cul/cal.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none //vdi-fileshare02/UEMprofiles/029256381/Desktop/cul/cal.vhd
+QuestaSim-64 vcom 10.7 Compiler 2017.12 Dec  7 2017
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_arith
+-- Loading package STD_LOGIC_UNSIGNED
+-- Compiling entity Calc
+-- Compiling architecture Behavioral of Calc
+
+} {} {}}

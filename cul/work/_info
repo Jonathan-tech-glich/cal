@@ -1,0 +1,101 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/questasim64_10.7/examples
+T_opt
+!s110 1797032931
+VH]SIa`9oohER=YjJ7Xj2D2
+04 4 10 work calc behavioral 1
+=1-005056a62fea-6b1c8be2-13e-2b68
+o-quiet -auto_acc_if_foreign -work work +acc
+tCvgOpt 0
+n@_opt
+OL;O;10.7;67
+Ecalc
+Z0 w1797032802
+Z1 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
+Z2 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+Z5 d//vdi-fileshare02/UEMprofiles/029256381/Desktop/cul
+Z6 8//vdi-fileshare02/UEMprofiles/029256381/Desktop/cul/cal.vhd
+Z7 F//vdi-fileshare02/UEMprofiles/029256381/Desktop/cul/cal.vhd
+l0
+L7
+V@C?Cl]_08Ho[>:FZ=]Izb3
+!s100 7[bD8OMN^LGYXKM:Lcek92
+Z8 OL;C;10.7;67
+32
+Z9 !s110 1797032861
+!i10b 1
+Z10 !s108 1797032861.000000
+Z11 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|//vdi-fileshare02/UEMprofiles/029256381/Desktop/cul/cal.vhd|
+Z12 !s107 //vdi-fileshare02/UEMprofiles/029256381/Desktop/cul/cal.vhd|
+!i113 0
+Z13 o-work work -2002 -explicit
+Z14 tExplicit 1 CvgOpt 0
+Abehavioral
+R1
+R2
+R3
+R4
+DEx4 work 4 calc 0 22 @C?Cl]_08Ho[>:FZ=]Izb3
+l37
+L19
+V>j0W7<AMWHPMl_Le@V=Ye2
+!s100 3Kmhh`hF[zlOX`4bR<:8f2
+R8
+32
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Ereg
+Z15 w1797031696
+R3
+R4
+R5
+Z16 8//vdi-fileshare02/UEMprofiles/029256381/Desktop/cul/reg.vhd
+Z17 F//vdi-fileshare02/UEMprofiles/029256381/Desktop/cul/reg.vhd
+l0
+L5
+V5DicZ[`5ZzgMSIWVRYRaH0
+!s100 7AQ?:U^RkVE2k?3blUoB]3
+R8
+32
+Z18 !s110 1797031998
+!i10b 1
+Z19 !s108 1797031998.000000
+Z20 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|//vdi-fileshare02/UEMprofiles/029256381/Desktop/cul/reg.vhd|
+Z21 !s107 //vdi-fileshare02/UEMprofiles/029256381/Desktop/cul/reg.vhd|
+!i113 0
+R13
+R14
+Abehavioral
+R3
+R4
+DEx4 work 3 reg 0 22 5DicZ[`5ZzgMSIWVRYRaH0
+l17
+L16
+Vngb>;=gmMnI3c9A@m=[I>3
+!s100 ^2lE9gmbUU4Bcf>M]?HU]0
+R8
+32
+R18
+!i10b 1
+R19
+R20
+R21
+!i113 0
+R13
+R14
